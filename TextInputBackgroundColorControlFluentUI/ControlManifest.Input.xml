@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="TextInputColorFluentUI" constructor="TextInputColorChangerControlFluentUI" version="0.0.11" display-name-key="TextInputColorControlFluentUI" description-key="A PCF to Change the color in a TextInput with FluentUI" control-type="virtual" >
+    <external-service-usage enabled="false">
+    </external-service-usage>
+    <property name="backgroundColorValue" display-name-key="Property_Color_Value" description-key="Enter a valid css color attribute rgb(a),hex,hsl" of-type="SingleLine.Text" usage="input" required="true" />
+    <property name="textColorValue" display-name-key="Property_Color_Value" description-key="Enter a valid css color attribute rgb(a),hex,hsl" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="textInput" display-name-key="Property_Input_Text" description-key="Provide the text which used in the input field" of-type="SingleLine.Text" usage="bound" required="true" />
+    <resources>
+      <code path="index.ts" order="1"/>
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+    </resources>
+  </control>
+</manifest>
