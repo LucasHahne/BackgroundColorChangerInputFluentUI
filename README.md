@@ -26,6 +26,13 @@ RGBA: rgba(255, 87, 51, 0.8)
 HSL:  hsl(9, 100%, 60%)
 ```
 
+## Example
+
+You will just have to add the control to your model driven app text input control and apply your colors. 
+After that you should be able to see your form like that:
+
+<img width="320" height="102" alt="image" src="https://github.com/user-attachments/assets/a176e635-f000-4f53-8bd0-369721282761" />
+
 ## License
 
 This PCF is licensed with an MIT License
