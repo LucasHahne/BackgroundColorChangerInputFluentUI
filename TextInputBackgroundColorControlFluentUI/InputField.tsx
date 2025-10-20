@@ -11,6 +11,14 @@ const useStyles = makeStyles({
   root: {
     width: "100% !important",
     display: "flex",
+    borderRadius: "4px",
+  },
+  input: {
+    width: "100%",
+    "& input": {
+      // Target the actual input element
+      color: "inherit !important", // Use !important to override Fluent UI styles
+    },
   },
 });
 
@@ -48,6 +56,7 @@ export const InputField: React.FC<IInputFieldProps> = (props) => {
         className={styles.root}
         style={{
           backgroundColor: props.backgroundColor,
+          color: props.textColor,
         }}
       >
         <Input
@@ -55,8 +64,7 @@ export const InputField: React.FC<IInputFieldProps> = (props) => {
           value={text}
           appearance="underline"
           onChange={handleChange}
-          style={{ width: "100%", minWidth: "100%", display: "flex" }}
-          input={{ style: { color: props.textColor } }}
+          className={styles.input}
         />
       </div>
     </FluentProvider>

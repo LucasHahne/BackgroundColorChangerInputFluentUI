@@ -43,6 +43,7 @@ export class TextInputColorChangerControlFluentUI
       context.parameters.backgroundColorValue.raw || "#ffffff";
     const textColorInput = context.parameters.textColorValue.raw || "#000000ff";
 
+    console.log(textColorInput);
     const props: IInputFieldProps = {
       text: userInput,
       backgroundColor: backgroundColorInput,
