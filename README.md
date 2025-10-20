@@ -33,6 +33,11 @@ After that you should be able to see your form like that:
 
 <img width="320" height="102" alt="image" src="https://github.com/user-attachments/assets/a176e635-f000-4f53-8bd0-369721282761" />
 
+## Solutions
+
+A managed and an unmanaged solution can be found here:
+https://github.com/LucasHahne/BackgroundColorChangerInputFluentUI/tree/main/Solutions
+
 ## License
 
 This PCF is licensed with an MIT License
