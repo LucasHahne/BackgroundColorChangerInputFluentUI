@@ -25,3 +25,7 @@ RGB:  rgb(255, 87, 51)
 RGBA: rgba(255, 87, 51, 0.8)
 HSL:  hsl(9, 100%, 60%)
 ```
+
+## License
+
+This PCF is licensed with an MIT License
